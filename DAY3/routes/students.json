@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Ravi",
+    "branch": "CSE"
+  },
+  {
+    "id": 2,
+    "name": "Sita",
+    "branch": "ECE"
+  },
+  {
+    "id": 3,
+    "name": "Arjun",
+    "branch": "IT"
+  }
+]
